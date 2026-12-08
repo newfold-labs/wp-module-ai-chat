@@ -48,7 +48,7 @@
 		"@modelcontextprotocol/sdk": "^1.32.2",
 		"@wordpress/icons": "^21.1.0",
 		"classnames": "^2.5.1",
-		"dompurify": "^3.5.0",
+		"dompurify": "^3.5.1",
 		"lucide-react": "^1.88.0",
 		"openai": "^7.69.0"
 	}
