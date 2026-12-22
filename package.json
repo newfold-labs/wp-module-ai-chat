@@ -39,7 +39,7 @@
 	"devDependencies": {
 		"@wordpress/eslint-plugin": "^29.0.0",
 		"@wordpress/prettier-config": "^5.4.1",
-		"@wordpress/scripts": "^37.3.0",
+		"@wordpress/scripts": "^38.0.1",
 		"eslint": "^10.17.0",
 		"eslint-plugin-prettier": "^5.5.7",
 		"prettier": "^3.10.3"
